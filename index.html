@@ -1,12 +1,13 @@
+<!DOCTYPE html>
 <!--Here I will begin setting up the website structure, 
 organizing the main sections and adding
  the images provided by the professor-->
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Welcome to Three Star Media</title>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
     <!--Here I am creating the structure of the header and adding a list-->
@@ -15,20 +16,20 @@ organizing the main sections and adding
         <img src="images/logo.png" alt="Logo">
         <nav>
             <ul>
-                <li>Home</li>
-                <li>About Us</li>
-                <li>Services</li>
-                <li>Team</li>
-                <li>Contact</li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
             <form>
                 <input type="search" placeholder="Search...">
-                <button type="submit">&nbsp;&#128269;</button>
+                <button type="submit">&#128269;</button>
             </form>
         </nav>
     </header>
 <main>
-    <section>
+    <section class="banner">
         <!--this time i add the second pictucture which 
         is the background of the title-->
         <img src="images/main-banner.jpg" alt="Principal Banner">
@@ -39,8 +40,10 @@ organizing the main sections and adding
         </p>
         <button>Connect with us</button>
     </section>
+
+
     <!--i add a new section and an image  for the second part of the website-->
-    <section>
+    <section class="about">
         <h2>About us</h2>
         <img src="images/about-us.jpg" alt="Office break area">
         <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias, fugiat! Odit, sint a numquam excepturi sed blanditiis 
@@ -52,9 +55,10 @@ organizing the main sections and adding
         </p>
     </section>
 
+
     <!--next step i create a new section for our services and i add five articles and five
     and images to complete half of my web-->
-    <section>
+    <section class="services">
         <h2>Our Service</h2>
         <article>
             <img src="images/digital.jpg" alt="digital transformation">
@@ -147,10 +151,13 @@ organizing the main sections and adding
 
 
     <!-- I added a contact section-->
-    <section>
+    <section class="contact">
         <h2>Contact Us</h2>
+        
         <!-- Contact form section -->
-         <h3>Send us a menssage</h3>
+
+         <div>
+             <h3>Send us a menssage</h3>
 
          <form>
                 <label for="name">Name:</label>
@@ -159,20 +166,20 @@ organizing the main sections and adding
                 <input type="email" id="email" name="email"><br><br>
                 <label for="message">Message:</label><br>
                 <textarea id="message" name="message"></textarea><br>
-                <input type="send" value="Send">
+                <input type="submit" value="Send">
             </form>
-    </section>
+         </div>
 
-
-    <!-- added location using iframe-->
-    <section>
-        <h2>Location</h2>
+         <!-- added location using iframe-->
+         <div>
+             <h2>Location</h2>
         <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2847.7605754017604!2d-75.76110584758241!3d45.34984429671231!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1ses-419!2sca!4v1796104786178!5m2!1ses-419!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>"
-    </section>
+         </div>
 
-    <!-- Hours of operation -->
-    <section>
-        <h3>Hours of operation</h3>
+
+            <!-- added hours of operation using a table-->
+         <div>
+              <h3>Hours of operation</h3>
         <table>
             <tr>
                 <th>Days</th>
@@ -189,8 +196,11 @@ organizing the main sections and adding
                 <td>closed</td>
             </tr>
         </table>
-    </section>
+         </div>
 
+    </section>
+   
+    
 </main> 
 <!-- Footer section -->
         <footer>
