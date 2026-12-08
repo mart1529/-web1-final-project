@@ -56,7 +56,8 @@ table {
  ****************************************************************************/
 
 /*I am using these properties to style my main header; I have added background colors and 
-aligned my list so that it appears centered.   */
+aligned my list using display so that it appears centered. */
+
 
 body {
     font-family: "Open-Sans", sans-serif;
@@ -69,9 +70,6 @@ body {
 }
 
 header {
-display: flex;
-flex-direction: column;
-align-items: center;
 background-color: #c78c06;
 
 }
@@ -84,19 +82,9 @@ nav {
 
 }
 
-/* In this section, I have decided to use `nth-child` to customize each element in my 
-list individually, by adding color and background styling.*/
-
-nav ul li:nth-child(1) a {
-    background-color: #c78c06;
-    color:black;
-    display: block;
-    margin: auto;
- }
 
 
-
- ul {
+ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
@@ -110,15 +98,44 @@ nav ul li:nth-child(1) a {
     display: inline-block;
    }
 
-   header {
-    max-width: 500px;
-    margin: 0 auto;
-    border: 8px solid #222;
-   }
+   
 
    header img {
     align-self: flex-start;
    }
+
+
+
+/* In this section, I have decided to use `nth-child` to customize each element in my 
+list individually, by adding color and background styling.*/
+
+ nav ul li a {
+    background-color: #222;
+    color:#c78c06
+ }
+
+nav ul li:nth-child(1) a {
+    background-color: #c78c06;
+    color:black;
+    display: block;
+    margin: auto;
+ }
+
+
+ /*  */
+
+nav form{
+   display: flex;
+}
+nav form input{
+   flex-grow: 1;
+}
+
+/****************************************************************************
+                        baneer sectien
+ ****************************************************************************/
+
+ 
 
 
 /****************************************************************************
