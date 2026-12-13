@@ -150,10 +150,83 @@ padding: 0;
 
 
 /****************************************************************************
-                        banner section
+                        container section
  ****************************************************************************/
 
+ /* configure the main area with relative positioning and a dark background,
+ creating the base layer so other alements can be placed accurately inside it */
+
+.banner {
+position: relative;
+background-color: #222;
+}
+
+
+
+.banner-img {
+width: 100%
+}
+
+
+.banner-box {
+position: absolute;
+top: 20px;
+left: 0;
+right: 0;
+bottom: 20px;
+background-color: rgba(0, 0, 0, 0.6);
+color: white;
+padding: 20px 15px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+}
+/* main page h1 styling */
+.banner-title {
+font-size: 2.2rem;
+font-weight: bold;
+margin-bottom: 10px;
+}
+
+
+.banner-text{
+margin-bottom: 10px;
+font-size: 0.8rem;
+
+}
+
+/* styling the button with a solid background, centered text, and an arrow 
+indicator for a distrinct, clickable look  */
+
+.banner-btn {
+   background-color: #c78c06;
+   color: #222;
+   border: none;
+   padding: 20px 40px;
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   font-weight: bold;
+}
+/* i use AI to know how to create the triangle in the button */
+.banner-btn::after {
+   content:"";
+   width: 0;
+   height: 0;
+   border:6px solid transparent;
+   border-left: 10px solid #222;
+   display: inline-block;
+   margin-left: 8px;
+}
+
+
  
+
+
+
+
+
 
 
 /****************************************************************************
