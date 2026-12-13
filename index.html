@@ -24,7 +24,14 @@ organizing the main sections and adding
             </ul>
             <form>
                 <input type="search" placeholder="Search...">
-                <button type="submit">Search</button>
+                <!-- i use AI to help me build the search icon because i was'nt sure how to do it from scratch -->
+                 <!-- AI Prompt: how do i create a magnifying glass search icon in that matches a specific color?-->
+                <button type="submit" class="search-btn" aria-label="Search">
+                      <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#c78c06" stroke-width="2.5" />
+                      <line x1="15.5" y1="15.5" x2="21" y2="21" stroke="#c78c06" stroke-width="2.5" stroke-linecap="square"/>
+                      </svg>
+                </button>
             </form>
         </nav>
     </header>
@@ -35,7 +42,7 @@ organizing the main sections and adding
 
         <!-- AI Prompt:  can u fix my html because there is something in this section <img src="images/main-banner.jpg" 
          alt="Principal Banner"> that does not match my css-->
-         
+
         <div class="container">
             <img class="banner-img" src="images/main-banner.jpg" alt="Principal Banner">
             <div class="banner-box">

@@ -122,7 +122,9 @@ nav ul li:nth-child(1) a {
  }
 
 
- /*  */
+ /****************************************************************************
+                        banner section
+ ****************************************************************************/
 
 nav form{
    display: flex;
@@ -130,6 +132,22 @@ nav form{
 nav form input{
    flex-grow: 1;
 }
+
+
+/* i styled the search button with fixed dimensions, a gold border, and zero padding to ensure the svg icon
+is perfectly centered and matches the mockup's design*/ 
+
+.search-btn {
+width:36px;
+height:36px;
+background-color: #222;
+border: 1px solid #c78c06;
+display:flex;
+justify-content: center;
+align-items: center;
+padding: 0;
+}
+
 
 /****************************************************************************
                         banner section
