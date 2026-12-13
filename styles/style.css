@@ -123,7 +123,7 @@ nav ul li:nth-child(1) a {
 
 
  /****************************************************************************
-                        banner section
+                        Banner section
  ****************************************************************************/
 
 nav form{
@@ -150,7 +150,7 @@ padding: 0;
 
 
 /****************************************************************************
-                        container section
+                     Container section
  ****************************************************************************/
 
  /* configure the main area with relative positioning and a dark background,
@@ -221,8 +221,36 @@ indicator for a distrinct, clickable look  */
 }
 
 
- 
+ /****************************************************************************
+                        About  section
+ ****************************************************************************/
 
+ /* i styles the about section using flexbox in column layout to stack the elements vertically. 
+ also i add a background color, border and internal spacing to frame the content,
+  while styling the image, header, and the text to align the overall design and keep 
+  the layout neat and organized */
+
+.about {
+   background-color: #ffe6ac; 
+   border: 6px solid #ffe6ac ; 
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.about img {
+   max-width: 100%;
+   margin-top: 20px;
+}
+
+.about h2 {
+   font-size: 2.5rem;
+   font-weight: bold;
+}
+
+.about p {
+   font-size: 0.8rem;
+}
 
 
 
