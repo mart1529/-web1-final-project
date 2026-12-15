@@ -558,6 +558,89 @@ footer p {
  ****************************************************************************/
 
  /* this part makes the page look great on bigger screens, adjusting the layout for tablets and desktops */
+
 @media (min-width: 760px) {
-    
+
+   main { max-width: 1200px;
+   margin: auto;
+  }
+
+
+  header{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: #222;
+   margin: auto;
+   max-width: 1200px;
+   padding: 0.20px;
+  }
+
+  header nav ul {
+   display: flex;
+   gap: 20px;
+  }
+  
+  .nav-items {
+   display: flex;
+   gap: 30px;
+   justify-content: center;
+  }
+
+
+  .logo {
+   margin-left: 60px;
+  }
+
+  /* Here I style the banner box to make it smaller and centered, in line with the example */
+
+ .banner-box {
+   max-width: 1100px; /* Limits the width of the dark box so that the photo remains visible on the sides */
+   width: 80%;
+   margin: 0 auto; /* Centers the dark box horizontally */
+   padding: 15px 30px;
+ }
+ .banner-title{
+   font-size: 64px;
+   max-width: 750px;
+ }
+
+/* Here, I adjusted the image and the content—the title and the paragraph—so they
+ appear side-by-side using display flex. */
+
+.about {
+   display: flex;
+   flex-direction: row;
+   align-items: flex-start;
+   gap: 30px;
+   padding: 10px 2%;
+}
+
+.about img, .about-content{
+   width: 50%;
+}
+.about-content h2{
+   margin-top: 0;
+   margin-bottom: 20px;
+}
+
+.about-content p{
+   margin-bottom: 20px;
+}
+
+.about img {
+   height: 230px;
+   object-fit: cover;
+}
+
+
+/*  */
+
+.services {
+   display: grid;
+}
+
+
+
+  
 }
