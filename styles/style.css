@@ -158,13 +158,14 @@ padding: 0;
 
 .banner {
 position: relative;
-background-color: #222;
 }
 
 
 
 .banner-img {
-width: 100%
+width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 
@@ -204,12 +205,12 @@ indicator for a distrinct, clickable look  */
    background-color: #c78c06;
    color: #222;
    border: none;
-   padding: 30px 40px;
+   padding: 20px 30px;
    display:flex;
    align-items: center;
    justify-content: center;
    font-weight: bold;
-   margin-top: 20px;
+   margin-top: 6px;
 }
 /* i use AI to know how to create the triangle in the button */
 .banner-btn::after {
@@ -654,8 +655,6 @@ footer p {
     gap: 15px;
     max-width: 100%;  
     padding: 40px 12%;   
-    background-color: white;
-
   }
 
   .services h2 {
@@ -738,7 +737,6 @@ footer p {
     max-width: 100%; 
     margin: 0 auto;
     padding: 40px 20px;
-    background-color: white;
     gap: 0;
   }
 
@@ -772,6 +770,60 @@ footer p {
   .team article:nth-of-type(2) h3,
   .team article:nth-of-type(2) p {
     grid-column: 1;
+  }
+
+
+
+   /****************************************************************************
+                     Contact and Footer - Media Queries
+ ****************************************************************************/
+
+
+  /*CSS Grid splits the contact section into two columns, putting the form on the left and the map on the right,
+   while the schedule table spans the bottom row.  */
+
+    .contact {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    max-width: 100%; 
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+ 
+  .contact > h2 {
+    grid-column: span 2;
+  }
+
+  /* 2. Form (1st div) at the top left */
+  .contact > div:nth-of-type(1) {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  /* 3. Map (.location) at the top right */
+  .contact .location {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+ /* 4. Schedule table (2nd div) at the bottom, spanning the full width */
+  .contact > div:nth-of-type(2) {
+    grid-column: span 2;
+    grid-row: 3;
+  }
+
+ /* Adjustment to ensure the map fills its right half properly */
+  .contact .map {
+    width: 100%;
+    height: 360px;
+
+
+  /* footer styling */
+  footer {
+   max-width: 100%;
+   padding: 25px;
   }
 
 
