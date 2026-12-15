@@ -184,9 +184,10 @@ align-items: flex-start;
 }
 /* main page h1 styling */
 .banner-title {
-font-size: 2.2rem;
+font-size: 3rem;
 font-weight: bold;
 margin-bottom: 10px;
+line-height: 1.5;
 }
 
 
@@ -203,11 +204,12 @@ indicator for a distrinct, clickable look  */
    background-color: #c78c06;
    color: #222;
    border: none;
-   padding: 20px 40px;
+   padding: 30px 40px;
    display:flex;
    align-items: center;
    justify-content: center;
    font-weight: bold;
+   margin-top: 20px;
 }
 /* i use AI to know how to create the triangle in the button */
 .banner-btn::after {
@@ -253,7 +255,7 @@ indicator for a distrinct, clickable look  */
 }
 
  /****************************************************************************
-   Service, marketing, Video Production,Web Development, Print section
+   Services: marketing, Video Production,Web Development, Print section
  ****************************************************************************/
 
  /* i applied stylings directly  to html tags to ensure all articles in the section share the same
@@ -263,6 +265,7 @@ indicator for a distrinct, clickable look  */
    display: flex;
    flex-direction: column;
    gap: 20px;
+   border: 8px solid white;
  }
 
 
@@ -321,7 +324,7 @@ indicator for a distrinct, clickable look */
                          Our Vision section
  ****************************************************************************/
 
- /*  */
+ /*this section positions texts over an image to represent the company's vision, keeping thhe layout clean and centrered */
 
 .vision {
    position: relative;
@@ -394,9 +397,10 @@ font-size: 0.8rem;
 
 .team {
    background-color: white;
-    display: flex;
+   display: flex;
    flex-direction: column;
    gap: 20px;
+   border: 8px solid white;
 }
 
  .team h2 {
@@ -426,7 +430,7 @@ font-size: 0.8rem;
 
  /* I have added these rules with the goal of making the subtitle darker and
   adding a line above the paragraph */
-  
+
  .team .role{
    border-top: 2px solid #c78c06;
   padding: 10px 0;
@@ -441,7 +445,107 @@ font-size: 0.8rem;
                            Contact  section
  ****************************************************************************/
 
+ /* this section structures the contact form and details using flexbox, featuring bordered containers,
+ clear typography, and custom button styling */
 
+.contact {
+   background-color: white;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+   border: 8px solid white;
+}
+
+ .contact h2 {
+   font-size: 2.5rem;
+   font-weight: bold;
+   margin-top: 20px;
+ }
+
+ .contact h3 {
+   font-size: 1.5rem;
+   font-weight: bold;
+   margin-bottom: 10px;
+ }
+
+ .contact label {
+   display: block;
+   margin-bottom: 5px;
+ }
+
+/* styling the form inputs and menssage textarea for consistent sizing and spacing */
+
+ .contact input, .contact textarea {
+   width: 100%;
+   padding: 8px;
+   margin-bottom: 8px;
+   box-sizing: border-box;
+ }
+
+ .contact textarea {
+   height: 150px;
+ }
+
+ .contact input[type="submit"] {
+   background-color:#222;
+   color: #c78c06;
+   border: none;
+   padding: 10px 20px;
+   font-weight: bold;
+   cursor: pointer;
+   width: auto;
+ }
+
+
+ /* styles the contact table headers and cells for alignment and readability */
+
+ .contact table {
+   width: 100%;
+   border-collapse: collapse;
+ } 
+
+ .contact th, .contact td {
+   border: 1px solid #222;
+   padding: 12px;
+   text-align: left;
+   font-size: 0.8rem;
+   
+ } 
+
+ .contact th {
+   background-color: #ffe6ac;
+   color: #222;
+   text-align: center;
+ }
+
+
+/* styles the location map  */
+
+ .contact .location h2 {
+   font-size: 1.5rem;
+   font-weight: bold;
+ }
+
+  .contact .map {
+   width: 100%;
+   display: block;
+
+  }
+ 
+/****************************************************************************
+                          Footer section  
+ ****************************************************************************/
+
+/* styles the footer section with a dark background and colored text */
+
+footer {
+   color:#c78c06;
+   padding-top: 20px;
+}
+footer p {
+   margin-bottom:15px;
+   font-size: 0.8rem;
+}
 
 
 
